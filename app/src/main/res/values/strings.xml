@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Porter Auto Accepter</string>
+    <string name="accessibility_description">Observes the visible Porter Driver screen for user-reviewed order filtering. It does not accept bookings automatically.</string>
+</resources>
